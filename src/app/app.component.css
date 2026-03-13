@@ -1,0 +1,30 @@
+.monday{
+     width: 300px;
+    height: 200px;
+    padding: 15px;
+    border: 10px solid navy; 
+    margin: 20px auto; 
+}
+
+.dottedBorder{
+      border-style:dotted;
+}
+.double-border{
+     border-style: double;
+}
+.koko{
+    border-color:brown;
+}
+.eww{
+    border-color:yellowgreen;
+}
+.smol{
+    border-width: 10px; 
+}
+.medium{
+    border-width: 80px; 
+}
+.age{
+    background-color: rgb(165, 106, 29);
+    text-decoration: double;
+}
